@@ -7,11 +7,7 @@ import { ThemeProvider } from "@/components/theme-provider"
 import { Suspense } from "react"
 import "./globals.css"
 
-export const metadata: Metadata = {
-  title: "Dataset Visualizer",
-  description: "Modern dataset visualizer with interactive charts and data analysis tools",
-  generator: "v0.app",
-}
+
 
 export default function RootLayout({
   children,
